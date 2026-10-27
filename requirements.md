@@ -1,4 +1,4 @@
-# Suggested Content
+# Suggested Content 
 Prepare a project proposal to outline your design.  Below are some suggested contents.
 * An overview of the design of your app to be built in this project
 * What are the main functionalities of your app?
