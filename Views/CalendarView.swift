@@ -1,167 +1,377 @@
-//
-//  CalendarView.swift
-//  
-//
-//  Created by Tvesha Kumar on 27/10/2026.
-//
-
 import SwiftUI
 
 struct CalendarView: View {
     @EnvironmentObject var store: JournalStore
-    @State private var month: Date = Date()
-    @State private var showSettings = false
 
-    private let cal = Calendar.current
+    @State private var month = Date()
+    @State private var selectedDate = Date()
+    @State private var showSettings = false
+    @State private var editing: JournalEntry?
+
+    @AppStorage("useEmotionColors")
+    private var useEmotionColors = true
+
+    private let calendar = Calendar.current
+
+    private let columns = Array(
+        repeating: GridItem(.flexible(), spacing: 4),
+        count: 7
+    )
+
+    private var monthStart: Date {
+        calendar.dateInterval(of: .month, for: month)?.start
+            ?? calendar.startOfDay(for: month)
+    }
+
+    private var monthEntries: [JournalEntry] {
+        store.entries(inMonth: month)
+    }
+
+    private var selectedEntries: [JournalEntry] {
+        JournalTheme.sorted(store.entries(on: selectedDate))
+    }
+
+    private var entriesByDay: [Date: [JournalEntry]] {
+        Dictionary(grouping: store.entries) {
+            calendar.startOfDay(for: $0.startDate)
+        }
+    }
+
+    private var weekdaySymbols: [String] {
+        let symbols = calendar.veryShortStandaloneWeekdaySymbols
+        let offset = calendar.firstWeekday - 1
+
+        return Array(symbols[offset...])
+            + Array(symbols[..<offset])
+    }
+
+    private var days: [Date] {
+        guard let dayRange = calendar.range(
+            of: .day,
+            in: .month,
+            for: monthStart
+        ) else {
+            return []
+        }
+
+        let weekday = calendar.component(.weekday, from: monthStart)
+        let leading = (weekday - calendar.firstWeekday + 7) % 7
+
+        let occupiedCells = leading + dayRange.count
+        let totalCells = ((occupiedCells + 6) / 7) * 7
+
+        return (0..<totalCells).compactMap { index in
+            calendar.date(
+                byAdding: .day,
+                value: index - leading,
+                to: monthStart
+            )
+        }
+    }
 
     var body: some View {
         NavigationStack {
-            VStack(spacing: 12) {
-                // Header
-                HStack {
-                    Text("Calendar").font(.largeTitle.bold())
-                    Spacer()
-                    Button { showSettings = true } label: {
-                        Image(systemName: "gearshape")
-                            .font(.title2)
-                            .foregroundStyle(.purple)
-                    }
-                }
-                .padding(.horizontal)
+            ScrollView {
+                VStack(alignment: .leading, spacing: 24) {
+                    HStack(alignment: .top) {
+                        JournalPageHeader(
+                            eyebrow: "Day by day",
+                            title: "Calendar",
+                            subtitle: "Every day holds a little story."
+                        )
 
-                // Month switcher
-                HStack {
-                    Button { shiftMonth(-1) } label: {
-                        Image(systemName: "chevron.left").font(.headline)
+                        JournalSettingsButton {
+                            showSettings = true
+                        }
                     }
-                    Spacer()
-                    Text(month.formatted(.dateTime.month(.wide).year()))
-                        .font(.headline)
-                    Spacer()
-                    Button { shiftMonth(1) } label: {
-                        Image(systemName: "chevron.right").font(.headline)
-                    }
-                }
-                .padding(.horizontal)
 
-                // Weekday header
-                HStack(spacing: 0) {
-                    ForEach(["Sun","Mon","Tue","Wed","Thu","Fri","Sat"], id: \.self) {
-                        Text($0).font(.caption2.weight(.semibold))
-                            .frame(maxWidth: .infinity)
-                            .foregroundStyle(.secondary)
-                    }
+                    calendarPanel
+                    selectedDaySection
                 }
-                .padding(.horizontal, 8)
+                .padding(.horizontal, 20)
+                .padding(.top, 20)
+                .padding(.bottom, 110)
+            }
+            .background {
+                JournalBackground()
+            }
+            .toolbar(.hidden, for: .navigationBar)
+        }
+        .tint(JournalTheme.accent)
+        .sheet(isPresented: $showSettings) {
+            SettingsView()
+        }
+        .sheet(item: $editing) { entry in
+            AddEntryView(existing: entry)
+                .environmentObject(store)
+        }
+    }
 
-                // Grid
-                GridMonthView(month: month, entries: store.entries)
+    private var calendarPanel: some View {
+        let groupedEntries = entriesByDay
+
+        return VStack(spacing: 20) {
+            monthNavigation
+
+            HStack {
+                Label(
+                    "\(monthEntries.count) " +
+                    (monthEntries.count == 1 ? "memory" : "memories"),
+                    systemImage: "sparkles"
+                )
+                .font(.caption)
+                .foregroundStyle(.secondary)
+
+                Spacer()
+
+                Button("Today") {
+                    let today = Date()
+                    month = today
+                    selectedDate = today
+                }
+                .font(.caption.weight(.semibold))
+                .padding(.horizontal, 12)
+                .padding(.vertical, 7)
+                .background {
+                    Capsule()
+                        .fill(JournalTheme.accent.opacity(0.09))
+                }
+            }
+
+            LazyVGrid(columns: columns, spacing: 6) {
+                ForEach(weekdaySymbols.indices, id: \.self) { index in
+                    Text(weekdaySymbols[index])
+                        .font(.caption2.weight(.semibold))
+                        .foregroundStyle(.secondary)
+                        .frame(maxWidth: .infinity)
+                        .padding(.bottom, 8)
+                }
+
+                ForEach(days, id: \.self) { date in
+                    dayButton(
+                        date,
+                        entries: groupedEntries[
+                            calendar.startOfDay(for: date)
+                        ] ?? []
+                    )
+                }
+            }
+
+            HStack(spacing: 7) {
+                Circle()
+                    .fill(JournalTheme.accent)
+                    .frame(width: 6, height: 6)
+
+                Text("Dots mark saved entries")
+                    .font(.caption2)
+                    .foregroundStyle(.secondary)
 
                 Spacer()
             }
-            .padding(.bottom, 100)
-            .background(Color(.systemGroupedBackground))
         }
-        .sheet(isPresented: $showSettings) { SettingsView() }
+        .padding(18)
+        .journalSurface(radius: 28)
+    }
+
+    private var monthNavigation: some View {
+        HStack(spacing: 8) {
+            Button {
+                shiftMonth(-1)
+            } label: {
+                Image(systemName: "chevron.left")
+                    .font(.subheadline.weight(.semibold))
+                    .frame(width: 44, height: 44)
+                    .background {
+                        Circle()
+                            .fill(JournalTheme.accent.opacity(0.07))
+                    }
+            }
+            .accessibilityLabel("Previous month")
+
+            Spacer(minLength: 0)
+
+            Text(month.formatted(.dateTime.month(.wide).year()))
+                .font(
+                    .system(
+                        .headline,
+                        design: .rounded,
+                        weight: .bold
+                    )
+                )
+                .multilineTextAlignment(.center)
+
+            Spacer(minLength: 0)
+
+            Button {
+                shiftMonth(1)
+            } label: {
+                Image(systemName: "chevron.right")
+                    .font(.subheadline.weight(.semibold))
+                    .frame(width: 44, height: 44)
+                    .background {
+                        Circle()
+                            .fill(JournalTheme.accent.opacity(0.07))
+                    }
+            }
+            .accessibilityLabel("Next month")
+        }
+    }
+
+    private func dayButton(
+        _ date: Date,
+        entries: [JournalEntry]
+    ) -> some View {
+        let isSelected = calendar.isDate(
+            date,
+            inSameDayAs: selectedDate
+        )
+
+        let isToday = calendar.isDateInToday(date)
+
+        let isCurrentMonth = calendar.isDate(
+            date,
+            equalTo: month,
+            toGranularity: .month
+        )
+
+        return Button {
+            selectedDate = date
+
+            if !isCurrentMonth {
+                month = date
+            }
+        } label: {
+            VStack(spacing: 6) {
+                Text("\(calendar.component(.day, from: date))")
+                    .font(
+                        .system(
+                            .subheadline,
+                            design: .rounded,
+                            weight: isSelected || isToday
+                                ? .bold
+                                : .regular
+                        )
+                    )
+                    .foregroundStyle(
+                        isCurrentMonth
+                            ? Color.primary
+                            : Color.secondary
+                    )
+
+                HStack(spacing: 3) {
+                    ForEach(entries.prefix(3)) { entry in
+                        Circle()
+                            .fill(
+                                useEmotionColors
+                                    ? entry.emotion.color
+                                    : JournalTheme.accent.opacity(0.55)
+                            )
+                            .frame(width: 6, height: 6)
+                    }
+                }
+                .frame(height: 6)
+            }
+            .frame(maxWidth: .infinity)
+            .frame(height: 52)
+            .background {
+                if isSelected {
+                    JournalFeatureGradient()
+                }
+            }
+            .clipShape(
+                RoundedRectangle(cornerRadius: 13)
+            )
+            .overlay {
+                RoundedRectangle(cornerRadius: 13)
+                    .stroke(
+                        isToday
+                            ? JournalTheme.accent.opacity(0.65)
+                            : Color.clear,
+                        lineWidth: 1.5
+                    )
+            }
+            .contentShape(
+                RoundedRectangle(cornerRadius: 13)
+            )
+        }
+        .buttonStyle(.plain)
+        .accessibilityLabel(
+            date.formatted(date: .complete, time: .omitted)
+        )
+        .accessibilityValue(
+            "\(entries.count) entries" +
+            (isSelected ? ", selected" : "") +
+            (isToday ? ", today" : "")
+        )
+    }
+
+    private var selectedDaySection: some View {
+        VStack(alignment: .leading, spacing: 14) {
+            HStack(alignment: .top) {
+                VStack(alignment: .leading, spacing: 5) {
+                    Text(
+                        selectedDate.formatted(
+                            .dateTime.month(.wide).day()
+                        )
+                    )
+                    .font(
+                        .system(
+                            .title2,
+                            design: .rounded,
+                            weight: .bold
+                        )
+                    )
+
+                    Text(
+                        selectedDate.formatted(
+                            .dateTime.weekday(.wide).year()
+                        )
+                    )
+                    .font(.subheadline)
+                    .foregroundStyle(.secondary)
+                }
+
+                Spacer()
+
+                Text("\(selectedEntries.count)")
+                    .font(.caption.weight(.semibold))
+                    .foregroundStyle(JournalTheme.accent)
+                    .padding(.horizontal, 11)
+                    .padding(.vertical, 7)
+                    .background(.thinMaterial, in: Capsule())
+            }
+
+            if selectedEntries.isEmpty {
+                JournalEmptyState(
+                    symbol: "cloud.sun",
+                    title: "A little space for a memory",
+                    message:
+                        "No entries start on this day. Tap + and " +
+                        "choose this date to add one."
+                )
+            } else {
+                ForEach(selectedEntries) { entry in
+                    Button {
+                        editing = entry
+                    } label: {
+                        JournalTimelineCard(entry: entry)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+        }
     }
 
     private func shiftMonth(_ delta: Int) {
-        if let new = cal.date(byAdding: .month, value: delta, to: month) {
-            month = new
+        guard let newMonth = calendar.date(
+            byAdding: .month,
+            value: delta,
+            to: monthStart
+        ) else {
+            return
         }
-    }
-}
 
-struct GridMonthView: View {
-    let month: Date
-    let entries: [JournalEntry]
-    private let cal = Calendar.current
-    private let columns = Array(repeating: GridItem(.flexible(), spacing: 4), count: 7)
-
-    var body: some View {
-        let days = daysInMonth()
-        LazyVGrid(columns: columns, spacing: 4) {
-            ForEach(days, id: \.self) { date in
-                DayCell(date: date,
-                        isCurrentMonth: cal.isDate(date, equalTo: month, toGranularity: .month),
-                        entries: entries.filter { cal.isDate($0.startDate, inSameDayAs: date) })
-            }
-        }
-        .padding(.horizontal, 8)
-    }
-
-    private func daysInMonth() -> [Date] {
-        guard let range = cal.range(of: .day, in: .month, for: month),
-              let first = cal.date(from: cal.dateComponents([.year, .month], from: month))
-        else { return [] }
-        let weekday = cal.component(.weekday, from: first) // 1 = Sun
-        let leading = weekday - 1
-
-        var days: [Date] = []
-        // Leading days from prev month
-        if leading > 0 {
-            for i in stride(from: leading, to: 0, by: -1) {
-                if let d = cal.date(byAdding: .day, value: -i, to: first) {
-                    days.append(d)
-                }
-            }
-        }
-        // Current month
-        for day in range {
-            if let d = cal.date(byAdding: .day, value: day - 1, to: first) {
-                days.append(d)
-            }
-        }
-        // Trailing to fill grid
-        while days.count % 7 != 0 {
-            if let last = days.last,
-               let d = cal.date(byAdding: .day, value: 1, to: last) {
-                days.append(d)
-            }
-        }
-        return days
-    }
-}
-
-struct DayCell: View {
-    let date: Date
-    let isCurrentMonth: Bool
-    let entries: [JournalEntry]
-
-    private var dayNumber: String {
-        "\(Calendar.current.component(.day, from: date))"
-    }
-    private var isToday: Bool { Calendar.current.isDateInToday(date) }
-
-    var body: some View {
-        VStack(spacing: 3) {
-            Text(dayNumber)
-                .font(.caption.weight(isToday ? .bold : .regular))
-                .foregroundStyle(
-                    isToday ? .white :
-                    (isCurrentMonth ? .primary : .secondary)
-                )
-                .frame(width: 24, height: 24)
-                .background(
-                    Circle().fill(isToday ? Color.purple : .clear)
-                )
-
-            // Up to 2 event chips
-            VStack(spacing: 2) {
-                ForEach(entries.prefix(2)) { e in
-                    Text(e.text.isEmpty ? e.emotion.name : e.text)
-                        .font(.system(size: 7))
-                        .lineLimit(1)
-                        .padding(.horizontal, 3)
-                        .padding(.vertical, 1)
-                        .frame(maxWidth: .infinity)
-                        .background(e.emotion.color)
-                        .clipShape(RoundedRectangle(cornerRadius: 3))
-                }
-            }
-        }
-        .frame(minHeight: 48, alignment: .top)
-        .opacity(isCurrentMonth ? 1 : 0.35)
-        .padding(2)
+        month = newMonth
+        selectedDate = newMonth
     }
 }
