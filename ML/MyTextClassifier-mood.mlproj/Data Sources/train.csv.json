@@ -1,0 +1,51 @@
+{
+  "activityEntities" : [
+    "dataSourceTrainingStarted",
+    [
+      {
+        "createdDate" : "2026-11-22T20:04:16Z",
+        "event" : "dataSourceTrainingStarted",
+        "id" : "E77B7388-A130-42BA-B043-FA8E5194FD66",
+        "subtitle" : "MyTextClassifier-mood 1",
+        "title" : "Used By"
+      }
+    ],
+    "dataSourceCreated",
+    [
+      {
+        "createdDate" : "2026-11-22T20:00:51Z",
+        "event" : "dataSourceCreated",
+        "id" : "41C4CF74-334D-4D0A-8984-43633E6AA670",
+        "subtitle" : "train.csv",
+        "title" : "Data Source Created"
+      }
+    ],
+    "dataSourceMetrics",
+    [
+      {
+        "createdDate" : "2026-11-22T20:04:16Z",
+        "event" : "dataSourceMetrics",
+        "id" : "C06742E8-A35E-4832-9C2F-79F81CB4C378",
+        "subtitle" : "6 Classes, 27,444 Items",
+        "title" : "Data Summary"
+      }
+    ]
+  ],
+  "createdDate" : "2026-11-22T20:00:51Z",
+  "dataPathRelativeToProjectURL" : "../train.csv/",
+  "dataResult" : {
+    "createdDate" : "2026-11-22T20:00:51Z",
+    "dataSourceID" : "20F93EDC-B95C-464B-9FF4-15A94F794749",
+    "dataURL" : "file:///Users/viitt/Documents/elec3644MobileAppDev/Group%20project/Kizuna-main%202/ML/train.csv"
+  },
+  "dataURL" : "file:///Users/viitt/Documents/elec3644MobileAppDev/Group%20project/Kizuna-main%202/ML/train.csv",
+  "experimentIDs" : [
+    "ED09D616-429F-4514-BB5B-0F5CD6CA0002"
+  ],
+  "id" : "20F93EDC-B95C-464B-9FF4-15A94F794749",
+  "modifiedDate" : "2026-11-22T20:04:16Z",
+  "pathType" : 0,
+  "preferredFilename" : "train.csv",
+  "title" : "train.csv",
+  "version" : "1.0"
+}

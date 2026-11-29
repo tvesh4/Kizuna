@@ -1,0 +1,29 @@
+{
+  "activityEntities" : [
+    "projectCreated",
+    [
+      {
+        "createdDate" : "2026-11-22T17:30:29Z",
+        "event" : "projectCreated",
+        "id" : "68C9F2CE-83B1-44C3-81BA-0DC3B8D4EF09",
+        "subtitle" : "MyTextClassifier-mood",
+        "title" : "Project Created"
+      }
+    ]
+  ],
+  "authorName" : "Vitus",
+  "createdDate" : "2026-11-22T17:30:29Z",
+  "description" : "distinguishing built in mood(s) from user text.",
+  "id" : "04EE2E0B-3BB0-4A84-8B04-53191C540ABA",
+  "license" : "",
+  "location" : "",
+  "modifiedDate" : "2026-11-22T17:30:29Z",
+  "projectName" : "MyTextClassifier-mood",
+  "settingsEntity" : {
+    "snapshotOnExtendTraining" : true,
+    "snapshotOnResumeTraining" : false
+  },
+  "taskType" : "textClassifier",
+  "title" : "Text Classification",
+  "version" : "1.1"
+}

@@ -1,0 +1,620 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0E8E5BD9BF48F9BF378CEB86 /* happy_sunny.wav in Resources */ = {isa = PBXBuildFile; fileRef = 475B3361AA1CA9465A7EA3AC /* happy_sunny.wav */; };
+		11CBFCCC01DE5E500BA7D3B0 /* SearchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E275114C015404F09E5EE0D /* SearchView.swift */; };
+		2FF4AE6B1F5F3C9896062DC9 /* EntryRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E8DCF2685AF7D3B2A8FDFB1 /* EntryRowView.swift */; };
+		32B6FD0328D06D46C2AADE8C /* calm_forest.wav in Resources */ = {isa = PBXBuildFile; fileRef = 954D19A9D0F5A316CB318BD3 /* calm_forest.wav */; };
+		38428C00EC39D8D52FCBC07E /* CloudKitJournalSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = 68EEE249029C1DE2A36161CA /* CloudKitJournalSync.swift */; };
+		39F1C80EBF3E28DCFAAFE63E /* JournalLinks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9B560DB7023BA719E62BED9A /* JournalLinks.swift */; };
+		407009D8045A308E35A323F1 /* angry_storm.wav in Resources */ = {isa = PBXBuildFile; fileRef = C553EFA0A73E0A95F9682440 /* angry_storm.wav */; };
+		408CB1988E1DB3F23CA24687 /* MusicTrackCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E9944E121E13E7071DE27A0 /* MusicTrackCard.swift */; };
+		415E43A9E393ECC1DAE0F07D /* JournalEntry.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29F54472AFB662E46575567B /* JournalEntry.swift */; };
+		45C94B2659BD0C4F7DC75E37 /* JournalTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 97B16470544C7998005D9C5D /* JournalTheme.swift */; };
+		49D8837700F1359B47F82F5E /* neutral_city.wav in Resources */ = {isa = PBXBuildFile; fileRef = 8FB6FB82546AB421D57DDE46 /* neutral_city.wav */; };
+		4CA7B5648E8A0504CCF1BC95 /* JournalAppApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 701DC1E1E6CEE9179C790831 /* JournalAppApp.swift */; };
+		5244C0BDD4A258B98C07C37C /* happy_walk.wav in Resources */ = {isa = PBXBuildFile; fileRef = D43DAB924BEA20C3D68F5A59 /* happy_walk.wav */; };
+		567DFEBAB66BFAD908D23A43 /* JournalTimelineCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0918530B36DD3BF9A33F11BA /* JournalTimelineCard.swift */; };
+		56A1C13C8618F3DA004A56EC /* CalendarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 05B5AA62653E7EDFA7308CED /* CalendarView.swift */; };
+		60DE48FE6E929E75C15F2AFD /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF15C07E6E3DF19E62E0C2A6 /* ContentView.swift */; };
+		648507D7EB1ED0FBBCDC19F1 /* MusicPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FC9579664F0C265223481B5B /* MusicPickerView.swift */; };
+		687ED82E70139851BB0A2A92 /* AddEntryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8C59D2C4CC88BBA7F18BEB4 /* AddEntryView.swift */; };
+		74ACCCBE5D0C6F120178D9B6 /* MusicTrack.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0B36D83AAE03AC41CD81C62 /* MusicTrack.swift */; };
+		78D918F1B398C21AD033B2D9 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F526DFA80290FF6621FD2A1C /* SettingsView.swift */; };
+		7CCF97D7DA29705009CF403C /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8F3D3A98C7AF03B9A037B7AC /* Foundation.framework */; };
+		7E8B2182C5292131701704E6 /* WritingSuggestionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A30AA129EADB50C55577915B /* WritingSuggestionService.swift */; };
+		7EE710CD6B2B34A7E108CE1F /* MemoriesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4787560F1D02BC966D3D6238 /* MemoriesView.swift */; };
+		7F70773C612DCE8AD529CFC1 /* anxious_clock.wav in Resources */ = {isa = PBXBuildFile; fileRef = 2E9A386CD2BA30BF9BCD721D /* anxious_clock.wav */; };
+		83BF695DCE715C1E46FF1800 /* LocationPickerView.swift in Sources */ = {isa = PBXBuildFile; fileRef = ACDE55038C917B6B232D7AE7 /* LocationPickerView.swift */; };
+		8CFD325B02D17EEA872F174E /* AssistSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6B06F972E600263CB3D03F5 /* AssistSheet.swift */; };
+		91FDC98CC646A8CDA64CFD95 /* JournalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81D3FE711E57096D3182F473 /* JournalStore.swift */; };
+		993477DBB398F5B41DED400E /* MusicService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1DBBA486C427589318731F97 /* MusicService.swift */; };
+		A81C4EC9C31C3EEEC4A84483 /* excited_pulse.wav in Resources */ = {isa = PBXBuildFile; fileRef = 78DAF730935DAE01EB96A00B /* excited_pulse.wav */; };
+		AA11000000000000000000A2 /* MoodSuggester.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA11000000000000000000A1 /* MoodSuggester.swift */; };
+		AA11000000000000000000B2 /* MoodClassifier.mlmodel in Sources */ = {isa = PBXBuildFile; fileRef = AA11000000000000000000B1 /* MoodClassifier.mlmodel */; };
+		AC11000000000000000000A2 /* AutomaticTagger.swift in Sources */ = {isa = PBXBuildFile; fileRef = AC11000000000000000000A1 /* AutomaticTagger.swift */; };
+		B1C0000000000000000000A2 /* Lexicon.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C0000000000000000000A1 /* Lexicon.swift */; };
+		B1C0000000000000000000B2 /* MoodRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C0000000000000000000B1 /* MoodRule.swift */; };
+		B1C0000000000000000000C2 /* MoodSlotChoice.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C0000000000000000000C1 /* MoodSlotChoice.swift */; };
+		B21BAB92C8969A99B933C017 /* ExportFormat.swift in Sources */ = {isa = PBXBuildFile; fileRef = B01688E71DFAEBB5966EF8C2 /* ExportFormat.swift */; };
+		C14A1DBF3FFE30980142EF36 /* sad_pier.wav in Resources */ = {isa = PBXBuildFile; fileRef = 76633C90D782B3DEF19DA47E /* sad_pier.wav */; };
+		CF03AB8C6E7C19C563A186BD /* sad_moon.wav in Resources */ = {isa = PBXBuildFile; fileRef = D32FDDB35DE5D4E5B901A50E /* sad_moon.wav */; };
+		D5C0E89CF96336196B6EEBEE /* TabBarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4EC6625DCBCF4C4609E0D711 /* TabBarView.swift */; };
+		D711000000000000000000A2 /* ARMemoryPlacementView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D711000000000000000000A1 /* ARMemoryPlacementView.swift */; };
+		D76D2284F5FCF889CAD746D3 /* calm_rain.wav in Resources */ = {isa = PBXBuildFile; fileRef = A6957D2245A9FD4FA2DBAA6F /* calm_rain.wav */; };
+		DF0C0B758CA55A95BD2325BB /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7FB5CC02051EE7E92A1F244 /* HomeView.swift */; };
+		E97DC6D8B7D60E75549FDE10 /* Emotion.swift in Sources */ = {isa = PBXBuildFile; fileRef = B830B2B8CB1032D4A8A5852E /* Emotion.swift */; };
+		EA914759F9F195631388BDD8 /* EntryMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A9379D835B78C9D473E8F180 /* EntryMapView.swift */; };
+		EF61726E342C14054334A339 /* EntryDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90B2EB318895F1E4A879206F /* EntryDetailView.swift */; };
+		F1E0437B336A6D131D3FFB6F /* DrawingCanvasView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3F18CC8C5C20DE9AA9548C3 /* DrawingCanvasView.swift */; };
+		F589227630B1A39000B786B7 /* MoodGardenView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F589227530B1A39000B786B7 /* MoodGardenView.swift */; };
+		F589227830B1A5B900B786B7 /* GardenWatering.swift in Sources */ = {isa = PBXBuildFile; fileRef = F589227730B1A5B900B786B7 /* GardenWatering.swift */; };
+		F589227A30B1A60000B786B7 /* GardenWateringView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F589227930B1A60000B786B7 /* GardenWateringView.swift */; };
+		F5D9959A30B18636009B98E4 /* JournalDrawingPreview.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5D9959930B18636009B98E4 /* JournalDrawingPreview.swift */; };
+		F5D995B230B1C700009B98E4 /* MemoryDreamscape.swift in Sources */ = {isa = PBXBuildFile; fileRef = F5D995B130B1C700009B98E4 /* MemoryDreamscape.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		05B5AA62653E7EDFA7308CED /* CalendarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CalendarView.swift; sourceTree = "<group>"; };
+		0918530B36DD3BF9A33F11BA /* JournalTimelineCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JournalTimelineCard.swift; sourceTree = "<group>"; };
+		0E8DCF2685AF7D3B2A8FDFB1 /* EntryRowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EntryRowView.swift; sourceTree = "<group>"; };
+		1DBBA486C427589318731F97 /* MusicService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MusicService.swift; sourceTree = "<group>"; };
+		1E9944E121E13E7071DE27A0 /* MusicTrackCard.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MusicTrackCard.swift; sourceTree = "<group>"; };
+		29F54472AFB662E46575567B /* JournalEntry.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JournalEntry.swift; sourceTree = "<group>"; };
+		2C99AD36C642E4B799D08C05 /* requirements(prototype).md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = "requirements(prototype).md"; sourceTree = "<group>"; };
+		2E9A386CD2BA30BF9BCD721D /* anxious_clock.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = anxious_clock.wav; sourceTree = "<group>"; };
+		475B3361AA1CA9465A7EA3AC /* happy_sunny.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = happy_sunny.wav; sourceTree = "<group>"; };
+		4787560F1D02BC966D3D6238 /* MemoriesView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MemoriesView.swift; sourceTree = "<group>"; };
+		4BF0165C77A3EE3A741FFAC9 /* Kizuna.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Kizuna.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		4EC6625DCBCF4C4609E0D711 /* TabBarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TabBarView.swift; sourceTree = "<group>"; };
+		68EEE249029C1DE2A36161CA /* CloudKitJournalSync.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CloudKitJournalSync.swift; sourceTree = "<group>"; };
+		701DC1E1E6CEE9179C790831 /* JournalAppApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JournalAppApp.swift; sourceTree = "<group>"; };
+		76633C90D782B3DEF19DA47E /* sad_pier.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = sad_pier.wav; sourceTree = "<group>"; };
+		78DAF730935DAE01EB96A00B /* excited_pulse.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = excited_pulse.wav; sourceTree = "<group>"; };
+		81D3FE711E57096D3182F473 /* JournalStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JournalStore.swift; sourceTree = "<group>"; };
+		89C260645145883D9D1E460C /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		8C96BA9730B2EBE200CCCC7A /* requirements(finalPro).md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "requirements(finalPro).md"; sourceTree = "<group>"; };
+		8F3D3A98C7AF03B9A037B7AC /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		8FB6FB82546AB421D57DDE46 /* neutral_city.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = neutral_city.wav; sourceTree = "<group>"; };
+		90B2EB318895F1E4A879206F /* EntryDetailView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EntryDetailView.swift; sourceTree = "<group>"; };
+		954D19A9D0F5A316CB318BD3 /* calm_forest.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = calm_forest.wav; sourceTree = "<group>"; };
+		97B16470544C7998005D9C5D /* JournalTheme.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JournalTheme.swift; sourceTree = "<group>"; };
+		9B560DB7023BA719E62BED9A /* JournalLinks.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JournalLinks.swift; sourceTree = "<group>"; };
+		9E275114C015404F09E5EE0D /* SearchView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SearchView.swift; sourceTree = "<group>"; };
+		A0B36D83AAE03AC41CD81C62 /* MusicTrack.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MusicTrack.swift; sourceTree = "<group>"; };
+		A30AA129EADB50C55577915B /* WritingSuggestionService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = WritingSuggestionService.swift; sourceTree = "<group>"; };
+		A6957D2245A9FD4FA2DBAA6F /* calm_rain.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = calm_rain.wav; sourceTree = "<group>"; };
+		A9379D835B78C9D473E8F180 /* EntryMapView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EntryMapView.swift; sourceTree = "<group>"; };
+		AA11000000000000000000A1 /* MoodSuggester.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MoodSuggester.swift; sourceTree = "<group>"; };
+		AA11000000000000000000B1 /* MoodClassifier.mlmodel */ = {isa = PBXFileReference; lastKnownFileType = file.mlmodel; name = MoodClassifier.mlmodel; path = Resources/MoodClassifier.mlmodel; sourceTree = "<group>"; };
+		AC11000000000000000000A1 /* AutomaticTagger.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AutomaticTagger.swift; sourceTree = "<group>"; };
+		ACDE55038C917B6B232D7AE7 /* LocationPickerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LocationPickerView.swift; sourceTree = "<group>"; };
+		AEBFE7848925D1C3AFCF959C /* Kizuna.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = Kizuna.entitlements; sourceTree = "<group>"; };
+		AF15C07E6E3DF19E62E0C2A6 /* ContentView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		B01688E71DFAEBB5966EF8C2 /* ExportFormat.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ExportFormat.swift; sourceTree = "<group>"; };
+		B1C0000000000000000000A1 /* Lexicon.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Lexicon.swift; sourceTree = "<group>"; };
+		B1C0000000000000000000B1 /* MoodRule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MoodRule.swift; sourceTree = "<group>"; };
+		B1C0000000000000000000C1 /* MoodSlotChoice.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MoodSlotChoice.swift; sourceTree = "<group>"; };
+		B3F18CC8C5C20DE9AA9548C3 /* DrawingCanvasView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DrawingCanvasView.swift; sourceTree = "<group>"; };
+		B6B06F972E600263CB3D03F5 /* AssistSheet.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AssistSheet.swift; sourceTree = "<group>"; };
+		B7FB5CC02051EE7E92A1F244 /* HomeView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B830B2B8CB1032D4A8A5852E /* Emotion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Emotion.swift; sourceTree = "<group>"; };
+		C553EFA0A73E0A95F9682440 /* angry_storm.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = angry_storm.wav; sourceTree = "<group>"; };
+		D32FDDB35DE5D4E5B901A50E /* sad_moon.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = sad_moon.wav; sourceTree = "<group>"; };
+		D43DAB924BEA20C3D68F5A59 /* happy_walk.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; path = happy_walk.wav; sourceTree = "<group>"; };
+		D711000000000000000000A1 /* ARMemoryPlacementView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ARMemoryPlacementView.swift; sourceTree = "<group>"; };
+		E8C59D2C4CC88BBA7F18BEB4 /* AddEntryView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AddEntryView.swift; sourceTree = "<group>"; };
+		F526DFA80290FF6621FD2A1C /* SettingsView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		F589227530B1A39000B786B7 /* MoodGardenView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MoodGardenView.swift; sourceTree = "<group>"; };
+		F589227730B1A5B900B786B7 /* GardenWatering.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GardenWatering.swift; sourceTree = "<group>"; };
+		F589227930B1A60000B786B7 /* GardenWateringView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GardenWateringView.swift; sourceTree = "<group>"; };
+		F5D9959930B18636009B98E4 /* JournalDrawingPreview.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JournalDrawingPreview.swift; sourceTree = "<group>"; };
+		F5D995B130B1C700009B98E4 /* MemoryDreamscape.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MemoryDreamscape.swift; sourceTree = "<group>"; };
+		FC9579664F0C265223481B5B /* MusicPickerView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MusicPickerView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		FEE782C41BF86D461D63F617 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7CCF97D7DA29705009CF403C /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		065FC5EB7CEE982C6E4818ED /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				81D3FE711E57096D3182F473 /* JournalStore.swift */,
+				F589227730B1A5B900B786B7 /* GardenWatering.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		0813C3DE18286EA2D58328C0 = {
+			isa = PBXGroup;
+			children = (
+				B43F0C0520EBB5F10EB81A8F /* Products */,
+				D3ADDF1E9C8E4FBA5C082C17 /* Frameworks */,
+				A301B4CD6889DA9042876328 /* Kizuna */,
+			);
+			sourceTree = "<group>";
+		};
+		37254AE04C1C58DB0CD85817 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				8F3D3A98C7AF03B9A037B7AC /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		7AABFB3089A629C839F1A556 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B830B2B8CB1032D4A8A5852E /* Emotion.swift */,
+				A9379D835B78C9D473E8F180 /* EntryMapView.swift */,
+				B01688E71DFAEBB5966EF8C2 /* ExportFormat.swift */,
+				29F54472AFB662E46575567B /* JournalEntry.swift */,
+				ACDE55038C917B6B232D7AE7 /* LocationPickerView.swift */,
+				A0B36D83AAE03AC41CD81C62 /* MusicTrack.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		9200EBFFC7236ADADB867904 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				0E8DCF2685AF7D3B2A8FDFB1 /* EntryRowView.swift */,
+				97B16470544C7998005D9C5D /* JournalTheme.swift */,
+				0918530B36DD3BF9A33F11BA /* JournalTimelineCard.swift */,
+				1E9944E121E13E7071DE27A0 /* MusicTrackCard.swift */,
+				4EC6625DCBCF4C4609E0D711 /* TabBarView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		94F771D3B6DC045866507B44 /* Music */ = {
+			isa = PBXGroup;
+			children = (
+				475B3361AA1CA9465A7EA3AC /* happy_sunny.wav */,
+				D43DAB924BEA20C3D68F5A59 /* happy_walk.wav */,
+				A6957D2245A9FD4FA2DBAA6F /* calm_rain.wav */,
+				954D19A9D0F5A316CB318BD3 /* calm_forest.wav */,
+				D32FDDB35DE5D4E5B901A50E /* sad_moon.wav */,
+				76633C90D782B3DEF19DA47E /* sad_pier.wav */,
+				C553EFA0A73E0A95F9682440 /* angry_storm.wav */,
+				78DAF730935DAE01EB96A00B /* excited_pulse.wav */,
+				8FB6FB82546AB421D57DDE46 /* neutral_city.wav */,
+				2E9A386CD2BA30BF9BCD721D /* anxious_clock.wav */,
+			);
+			name = Music;
+			path = Resources/Music;
+			sourceTree = "<group>";
+		};
+		A301B4CD6889DA9042876328 /* Kizuna */ = {
+			isa = PBXGroup;
+			children = (
+				701DC1E1E6CEE9179C790831 /* JournalAppApp.swift */,
+				AEBFE7848925D1C3AFCF959C /* Kizuna.entitlements */,
+				94F771D3B6DC045866507B44 /* Music */,
+				AA11000000000000000000B1 /* MoodClassifier.mlmodel */,
+				7AABFB3089A629C839F1A556 /* Models */,
+				89C260645145883D9D1E460C /* README.md */,
+				D973154C7E66FAF486E62E8D /* Services */,
+				065FC5EB7CEE982C6E4818ED /* ViewModels */,
+				E09687609B8891D6CD5ED590 /* Views */,
+				2C99AD36C642E4B799D08C05 /* requirements(prototype).md */,
+				8C96BA9730B2EBE200CCCC7A /* requirements(finalPro).md */,
+			);
+			name = Kizuna;
+			path = .;
+			sourceTree = "<group>";
+		};
+		B43F0C0520EBB5F10EB81A8F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4BF0165C77A3EE3A741FFAC9 /* Kizuna.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D3ADDF1E9C8E4FBA5C082C17 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				37254AE04C1C58DB0CD85817 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D973154C7E66FAF486E62E8D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				68EEE249029C1DE2A36161CA /* CloudKitJournalSync.swift */,
+				AC11000000000000000000A1 /* AutomaticTagger.swift */,
+				1DBBA486C427589318731F97 /* MusicService.swift */,
+				AA11000000000000000000A1 /* MoodSuggester.swift */,
+				B1C0000000000000000000A1 /* Lexicon.swift */,
+				B1C0000000000000000000B1 /* MoodRule.swift */,
+				B1C0000000000000000000C1 /* MoodSlotChoice.swift */,
+				A30AA129EADB50C55577915B /* WritingSuggestionService.swift */,
+				9B560DB7023BA719E62BED9A /* JournalLinks.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E09687609B8891D6CD5ED590 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				F589227930B1A60000B786B7 /* GardenWateringView.swift */,
+				E8C59D2C4CC88BBA7F18BEB4 /* AddEntryView.swift */,
+				05B5AA62653E7EDFA7308CED /* CalendarView.swift */,
+				9200EBFFC7236ADADB867904 /* Components */,
+				AF15C07E6E3DF19E62E0C2A6 /* ContentView.swift */,
+				B7FB5CC02051EE7E92A1F244 /* HomeView.swift */,
+				4787560F1D02BC966D3D6238 /* MemoriesView.swift */,
+				D711000000000000000000A1 /* ARMemoryPlacementView.swift */,
+				FC9579664F0C265223481B5B /* MusicPickerView.swift */,
+				9E275114C015404F09E5EE0D /* SearchView.swift */,
+				F526DFA80290FF6621FD2A1C /* SettingsView.swift */,
+				B6B06F972E600263CB3D03F5 /* AssistSheet.swift */,
+				B3F18CC8C5C20DE9AA9548C3 /* DrawingCanvasView.swift */,
+				F589227530B1A39000B786B7 /* MoodGardenView.swift */,
+				F5D9959930B18636009B98E4 /* JournalDrawingPreview.swift */,
+				F5D995B130B1C700009B98E4 /* MemoryDreamscape.swift */,
+				90B2EB318895F1E4A879206F /* EntryDetailView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		CADB38C5BE3A52EE637E64AD /* Kizuna */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 044C13E86ACE86992404F8D4 /* Build configuration list for PBXNativeTarget "Kizuna" */;
+			buildPhases = (
+				E2B6507739145216E835528E /* Sources */,
+				FEE782C41BF86D461D63F617 /* Frameworks */,
+				23FD41BAB796CCF568BE9CA3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Kizuna;
+			productName = Kizuna;
+			productReference = 4BF0165C77A3EE3A741FFAC9 /* Kizuna.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		0691D965785616169A4625E1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 2720;
+				TargetAttributes = {
+					CADB38C5BE3A52EE637E64AD = {
+						CreatedOnToolsVersion = 26.0;
+						ProvisioningStyle = Automatic;
+						SystemCapabilities = {
+							com.apple.iCloud = {
+								enabled = 1;
+							};
+						};
+					};
+				};
+			};
+			buildConfigurationList = 84D688315A2BD6612803192D /* Build configuration list for PBXProject "Kizuna" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0813C3DE18286EA2D58328C0;
+			productRefGroup = B43F0C0520EBB5F10EB81A8F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				CADB38C5BE3A52EE637E64AD /* Kizuna */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		23FD41BAB796CCF568BE9CA3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0E8E5BD9BF48F9BF378CEB86 /* happy_sunny.wav in Resources */,
+				5244C0BDD4A258B98C07C37C /* happy_walk.wav in Resources */,
+				D76D2284F5FCF889CAD746D3 /* calm_rain.wav in Resources */,
+				32B6FD0328D06D46C2AADE8C /* calm_forest.wav in Resources */,
+				CF03AB8C6E7C19C563A186BD /* sad_moon.wav in Resources */,
+				C14A1DBF3FFE30980142EF36 /* sad_pier.wav in Resources */,
+				407009D8045A308E35A323F1 /* angry_storm.wav in Resources */,
+				A81C4EC9C31C3EEEC4A84483 /* excited_pulse.wav in Resources */,
+				49D8837700F1359B47F82F5E /* neutral_city.wav in Resources */,
+				7F70773C612DCE8AD529CFC1 /* anxious_clock.wav in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E2B6507739145216E835528E /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F589227A30B1A60000B786B7 /* GardenWateringView.swift in Sources */,
+				4CA7B5648E8A0504CCF1BC95 /* JournalAppApp.swift in Sources */,
+				E97DC6D8B7D60E75549FDE10 /* Emotion.swift in Sources */,
+				EA914759F9F195631388BDD8 /* EntryMapView.swift in Sources */,
+				B21BAB92C8969A99B933C017 /* ExportFormat.swift in Sources */,
+				415E43A9E393ECC1DAE0F07D /* JournalEntry.swift in Sources */,
+				83BF695DCE715C1E46FF1800 /* LocationPickerView.swift in Sources */,
+				74ACCCBE5D0C6F120178D9B6 /* MusicTrack.swift in Sources */,
+				38428C00EC39D8D52FCBC07E /* CloudKitJournalSync.swift in Sources */,
+				AC11000000000000000000A2 /* AutomaticTagger.swift in Sources */,
+				993477DBB398F5B41DED400E /* MusicService.swift in Sources */,
+				AA11000000000000000000A2 /* MoodSuggester.swift in Sources */,
+				B1C0000000000000000000A2 /* Lexicon.swift in Sources */,
+				B1C0000000000000000000B2 /* MoodRule.swift in Sources */,
+				B1C0000000000000000000C2 /* MoodSlotChoice.swift in Sources */,
+				AA11000000000000000000B2 /* MoodClassifier.mlmodel in Sources */,
+				7E8B2182C5292131701704E6 /* WritingSuggestionService.swift in Sources */,
+				91FDC98CC646A8CDA64CFD95 /* JournalStore.swift in Sources */,
+				687ED82E70139851BB0A2A92 /* AddEntryView.swift in Sources */,
+				F5D9959A30B18636009B98E4 /* JournalDrawingPreview.swift in Sources */,
+				F5D995B230B1C700009B98E4 /* MemoryDreamscape.swift in Sources */,
+				56A1C13C8618F3DA004A56EC /* CalendarView.swift in Sources */,
+				2FF4AE6B1F5F3C9896062DC9 /* EntryRowView.swift in Sources */,
+				45C94B2659BD0C4F7DC75E37 /* JournalTheme.swift in Sources */,
+				567DFEBAB66BFAD908D23A43 /* JournalTimelineCard.swift in Sources */,
+				408CB1988E1DB3F23CA24687 /* MusicTrackCard.swift in Sources */,
+				D5C0E89CF96336196B6EEBEE /* TabBarView.swift in Sources */,
+				60DE48FE6E929E75C15F2AFD /* ContentView.swift in Sources */,
+				F589227630B1A39000B786B7 /* MoodGardenView.swift in Sources */,
+				DF0C0B758CA55A95BD2325BB /* HomeView.swift in Sources */,
+				7EE710CD6B2B34A7E108CE1F /* MemoriesView.swift in Sources */,
+				648507D7EB1ED0FBBCDC19F1 /* MusicPickerView.swift in Sources */,
+				11CBFCCC01DE5E500BA7D3B0 /* SearchView.swift in Sources */,
+				78D918F1B398C21AD033B2D9 /* SettingsView.swift in Sources */,
+				8CFD325B02D17EEA872F174E /* AssistSheet.swift in Sources */,
+				F1E0437B336A6D131D3FFB6F /* DrawingCanvasView.swift in Sources */,
+				F589227830B1A5B900B786B7 /* GardenWatering.swift in Sources */,
+				EF61726E342C14054334A339 /* EntryDetailView.swift in Sources */,
+				D711000000000000000000A2 /* ARMemoryPlacementView.swift in Sources */,
+				39F1C80EBF3E28DCFAAFE63E /* JournalLinks.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		129DAAE578837EEA8BF3C13A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		2514D022AF1E1FD2F9A593AC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Kizuna.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 7H2XZD2AH2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Kizuna;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Kizuna uses your camera to take entry photos and place or view room memories in augmented reality.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Kizuna uses your location when you add a place to a journal entry.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Kizuna uses the microphone to record voice memos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Kizuna lets you attach photos to journal entries.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tveshakumar.kizuna.journal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		4122A8F663854F02DA335FF2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9E37C7C43AA5F5BA4FF4E4DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = Kizuna.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = 7H2XZD2AH2;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Kizuna;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.utilities";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Kizuna uses your camera to take entry photos and place or view room memories in augmented reality.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Kizuna uses your location when you add a place to a journal entry.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Kizuna uses the microphone to record voice memos.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Kizuna lets you attach photos to journal entries.";
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.tveshakumar.kizuna.journal;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		044C13E86ACE86992404F8D4 /* Build configuration list for PBXNativeTarget "Kizuna" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2514D022AF1E1FD2F9A593AC /* Release */,
+				9E37C7C43AA5F5BA4FF4E4DC /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		84D688315A2BD6612803192D /* Build configuration list for PBXProject "Kizuna" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				129DAAE578837EEA8BF3C13A /* Debug */,
+				4122A8F663854F02DA335FF2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 0691D965785616169A4625E1 /* Project object */;
+}

@@ -1,0 +1,31 @@
+{
+  "activityEntities" : [
+    "dataSourceCreated",
+    [
+      {
+        "createdDate" : "2026-11-22T20:01:03Z",
+        "event" : "dataSourceCreated",
+        "id" : "7E8FD7E9-20A5-4CAD-86B4-FA17CC2F1C4B",
+        "subtitle" : "test.csv",
+        "title" : "Data Source Created"
+      }
+    ]
+  ],
+  "createdDate" : "2026-11-22T20:01:03Z",
+  "dataPathRelativeToProjectURL" : "../test.csv/",
+  "dataResult" : {
+    "createdDate" : "2026-11-22T20:01:03Z",
+    "dataSourceID" : "B3827732-9582-414E-A125-6363FDDEA36F",
+    "dataURL" : "file:///Users/viitt/Documents/elec3644MobileAppDev/Group%20project/Kizuna-main%202/ML/test.csv"
+  },
+  "dataURL" : "file:///Users/viitt/Documents/elec3644MobileAppDev/Group%20project/Kizuna-main%202/ML/test.csv",
+  "experimentIDs" : [
+    "ED09D616-429F-4514-BB5B-0F5CD6CA0002"
+  ],
+  "id" : "B3827732-9582-414E-A125-6363FDDEA36F",
+  "modifiedDate" : "2026-11-22T20:01:03Z",
+  "pathType" : 0,
+  "preferredFilename" : "test.csv",
+  "title" : "test.csv",
+  "version" : "1.0"
+}

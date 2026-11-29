@@ -1,0 +1,3824 @@
+{
+  "activityEntities" : [
+    "experimentCreated",
+    [
+      {
+        "createdDate" : "2026-11-22T17:30:30Z",
+        "event" : "experimentCreated",
+        "id" : "D2A3CF91-8EE1-43B1-8822-D01C3D58C68D",
+        "subtitle" : "MyTextClassifier-mood 1",
+        "title" : "Model Source Created"
+      }
+    ],
+    "evaluationStarted",
+    [
+      {
+        "createdDate" : "2026-11-22T20:27:13Z",
+        "event" : "evaluationStarted",
+        "id" : "A9087065-7237-40CC-9B94-C8AE622B82A0",
+        "subtitle" : "MyTextClassifier-mood 1",
+        "title" : "Testing Started"
+      }
+    ],
+    "trainingStarted",
+    [
+      {
+        "createdDate" : "2026-11-22T20:04:16Z",
+        "event" : "trainingStarted",
+        "id" : "8029EE7B-E257-4841-B0B4-F22F33566343",
+        "subtitle" : "10 iterations",
+        "title" : "Training Started"
+      }
+    ],
+    "trainingFinished",
+    [
+      {
+        "createdDate" : "2026-11-22T20:27:11Z",
+        "event" : "trainingFinished",
+        "id" : "514D0CAC-682F-4D62-BA9C-11EE27F72892",
+        "subtitle" : "10 iterations",
+        "title" : "Training Completed"
+      }
+    ],
+    "validationDataAdded",
+    [
+      {
+        "createdDate" : "2026-11-22T20:01:24Z",
+        "event" : "validationDataAdded",
+        "id" : "A623A061-011C-4B8A-A909-11A4BD01DA70",
+        "subtitle" : "val.csv",
+        "title" : "Validation Data Added"
+      }
+    ],
+    "evaluationDataAdded",
+    [
+      {
+        "createdDate" : "2026-11-22T20:01:24Z",
+        "event" : "evaluationDataAdded",
+        "id" : "6A033D90-060E-47FF-B8F6-4DEF4B971C84",
+        "subtitle" : "test.csv",
+        "title" : "Testing Data Added"
+      }
+    ],
+    "evaluationFinished",
+    [
+      {
+        "createdDate" : "2026-11-22T20:28:01Z",
+        "event" : "evaluationFinished",
+        "id" : "444F944B-3F3C-439F-B6B5-7789FFB84809",
+        "subtitle" : "MyTextClassifier-mood 1",
+        "title" : "Testing Completed"
+      }
+    ],
+    "trainingDataAdded",
+    [
+      {
+        "createdDate" : "2026-11-22T20:00:51Z",
+        "event" : "trainingDataAdded",
+        "id" : "EBC76FDB-A932-4A04-9AC2-861D910EF31E",
+        "subtitle" : "train.csv",
+        "title" : "Training Data Added"
+      }
+    ]
+  ],
+  "createdDate" : "2026-11-22T17:30:30Z",
+  "evaluationContainerEntity" : {
+    "createdDate" : "2026-11-22T20:28:01Z",
+    "evaluationEntities" : [
+
+    ],
+    "id" : "3f6e4d35-edee-48ff-b137-36c939456bf6",
+    "modifiedDate" : "2026-11-22T20:28:01Z",
+    "previewType" : "textClassifier",
+    "testingEvaluationEntity" : {
+      "accuracy" : 0.7481949458483754,
+      "analysedDataType" : "datasource",
+      "createdDate" : "2026-11-22T17:30:30Z",
+      "dataResult" : {
+        "classesCount" : 6,
+        "createdDate" : "2026-11-22T20:00:51Z",
+        "dataAnalysis" : {
+          "classifierAnalysis" : {
+            "labelStats" : {
+              "Angry" : 600,
+              "Anxious" : 324,
+              "Calm" : 600,
+              "Excited" : 600,
+              "Love" : 600,
+              "Sad" : 600
+            }
+          },
+          "issues" : [
+            {
+              "description" : "6 classes found, including Sad, Angry, Excited",
+              "severity" : "debug"
+            },
+            {
+              "description" : "3324 texts found, automatically creating validation set",
+              "severity" : "good"
+            },
+            {
+              "description" : "Smallest class is \"Anxious\" with 324 texts",
+              "severity" : "debug"
+            },
+            {
+              "description" : "Largest class is \"Sad\" with 600 text",
+              "severity" : "debug"
+            }
+          ],
+          "objectDetectorAnalysis" : {
+            "details" : {
+
+            }
+          },
+          "summary" : {
+            "canUseValidation" : 1,
+            "classCount" : 6,
+            "sampleCount" : 3324
+          }
+        },
+        "dataSourceID" : "B3827732-9582-414E-A125-6363FDDEA36F",
+        "dataURL" : "file:///Users/viitt/Documents/elec3644MobileAppDev/Group%20project/Kizuna-main%202/ML/test.csv",
+        "itemsCount" : 3324
+      },
+      "dataSourceID" : "B3827732-9582-414E-A125-6363FDDEA36F",
+      "evaluationResult" : {
+        "textClassifier" : {
+          "accuracy" : 0.7481949458483754,
+          "statsByLabel" : {
+            "Angry" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.677938808373591,
+                  "recall" : 0.7016666666666667
+                }
+              }
+            },
+            "Anxious" : {
+              "count" : 324,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.7827298050139275,
+                  "recall" : 0.8672839506172839
+                }
+              }
+            },
+            "Calm" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.6217457886676876,
+                  "recall" : 0.6766666666666666
+                }
+              }
+            },
+            "Excited" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.7890625,
+                  "recall" : 0.6733333333333333
+                }
+              }
+            },
+            "Love" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.8421955403087479,
+                  "recall" : 0.8183333333333334
+                }
+              }
+            },
+            "Sad" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.8120805369127517,
+                  "recall" : 0.8066666666666666
+                }
+              }
+            }
+          }
+        }
+      },
+      "finishTime" : "2026-11-22T20:28:01Z",
+      "id" : "1d682a80-b519-408b-b08b-ce776bdc066e",
+      "startTime" : "2026-11-22T20:27:13Z"
+    },
+    "trainingEvaluationEntity" : {
+      "analysedDataType" : "none",
+      "createdDate" : "2026-11-22T17:30:30Z",
+      "dataResult" : {
+        "classesCount" : 6,
+        "createdDate" : "2026-11-22T20:00:51Z",
+        "dataAnalysis" : {
+          "classifierAnalysis" : {
+            "labelStats" : {
+              "Angry" : 4800,
+              "Anxious" : 3444,
+              "Calm" : 4800,
+              "Excited" : 4800,
+              "Love" : 4800,
+              "Sad" : 4800
+            }
+          },
+          "issues" : [
+            {
+              "description" : "6 classes found, including Excited, Sad, Angry",
+              "severity" : "debug"
+            },
+            {
+              "description" : "27444 texts found, automatically creating validation set",
+              "severity" : "good"
+            },
+            {
+              "description" : "Smallest class is \"Anxious\" with 3444 texts",
+              "severity" : "debug"
+            },
+            {
+              "description" : "Largest class is \"Excited\" with 4800 text",
+              "severity" : "debug"
+            }
+          ],
+          "objectDetectorAnalysis" : {
+            "details" : {
+
+            }
+          },
+          "summary" : {
+            "canUseValidation" : 1,
+            "classCount" : 6,
+            "sampleCount" : 27444
+          }
+        },
+        "dataSourceID" : "20F93EDC-B95C-464B-9FF4-15A94F794749",
+        "dataURL" : "file:///Users/viitt/Documents/elec3644MobileAppDev/Group%20project/Kizuna-main%202/ML/train.csv",
+        "itemsCount" : 27444
+      },
+      "dataSourceID" : "20F93EDC-B95C-464B-9FF4-15A94F794749",
+      "evaluationResult" : {
+        "textClassifier" : {
+          "accuracy" : 0.8777510566972745,
+          "confusionMatrix" : [
+            {
+              "actual" : "Angry",
+              "count" : 4021,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 146,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 403,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 45,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 37,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 148,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 58,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 3259,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 50,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 13,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 10,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 54,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 444,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 45,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 3985,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 133,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 138,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 55,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 71,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 46,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 245,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 4088,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 266,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 84,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Love",
+              "count" : 47,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Love",
+              "count" : 25,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Love",
+              "count" : 156,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Love",
+              "count" : 111,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Love",
+              "count" : 4426,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Love",
+              "count" : 35,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 157,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 147,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 131,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 42,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 13,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 4310,
+              "expected" : "Sad"
+            }
+          ],
+          "statsByLabel" : {
+            "Angry" : {
+              "count" : 4800,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.8380575239683201,
+                  "recall" : 0.8377083333333334
+                }
+              }
+            },
+            "Anxious" : {
+              "count" : 3444,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.888495092693566,
+                  "recall" : 0.9462833914053427
+                }
+              }
+            },
+            "Calm" : {
+              "count" : 4800,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.8018108651911469,
+                  "recall" : 0.8302083333333333
+                }
+              }
+            },
+            "Excited" : {
+              "count" : 4800,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.9223826714801444,
+                  "recall" : 0.8516666666666667
+                }
+              }
+            },
+            "Love" : {
+              "count" : 4800,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.9051124744376278,
+                  "recall" : 0.9220833333333334
+                }
+              }
+            },
+            "Sad" : {
+              "count" : 4800,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.9197609901835254,
+                  "recall" : 0.8979166666666667
+                }
+              }
+            }
+          }
+        }
+      },
+      "id" : "22a0e009-2e44-48f0-a652-c139e4f6387b"
+    },
+    "validationEvaluationEntity" : {
+      "analysedDataType" : "datasource",
+      "createdDate" : "2026-11-22T17:30:30Z",
+      "dataResult" : {
+        "classesCount" : 6,
+        "createdDate" : "2026-11-22T20:00:51Z",
+        "dataAnalysis" : {
+          "classifierAnalysis" : {
+            "labelStats" : {
+              "Angry" : 600,
+              "Anxious" : 298,
+              "Calm" : 600,
+              "Excited" : 600,
+              "Love" : 600,
+              "Sad" : 600
+            }
+          },
+          "issues" : [
+            {
+              "description" : "6 classes found, including Excited, Angry, Calm",
+              "severity" : "debug"
+            },
+            {
+              "description" : "3298 texts found, automatically creating validation set",
+              "severity" : "good"
+            },
+            {
+              "description" : "Smallest class is \"Anxious\" with 298 texts",
+              "severity" : "debug"
+            },
+            {
+              "description" : "Largest class is \"Excited\" with 600 text",
+              "severity" : "debug"
+            }
+          ],
+          "objectDetectorAnalysis" : {
+            "details" : {
+
+            }
+          },
+          "summary" : {
+            "canUseValidation" : 1,
+            "classCount" : 6,
+            "sampleCount" : 3298
+          }
+        },
+        "dataSourceID" : "483543C3-EE23-4B81-B5FC-1F4A4B80A742",
+        "dataURL" : "file:///Users/viitt/Documents/elec3644MobileAppDev/Group%20project/Kizuna-main%202/ML/val.csv",
+        "itemsCount" : 3298
+      },
+      "dataSourceID" : "483543C3-EE23-4B81-B5FC-1F4A4B80A742",
+      "evaluationResult" : {
+        "textClassifier" : {
+          "accuracy" : 0.7583383869011522,
+          "confusionMatrix" : [
+            {
+              "actual" : "Angry",
+              "count" : 424,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 20,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 115,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 15,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 4,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Angry",
+              "count" : 22,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 18,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 249,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 15,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 3,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 2,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Anxious",
+              "count" : 11,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 91,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 11,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 430,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 37,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 18,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Calm",
+              "count" : 13,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 28,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 14,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 62,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 426,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 47,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Excited",
+              "count" : 23,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Love",
+              "count" : 12,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Love",
+              "count" : 7,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Love",
+              "count" : 33,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Love",
+              "count" : 31,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Love",
+              "count" : 500,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Love",
+              "count" : 17,
+              "expected" : "Sad"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 33,
+              "expected" : "Angry"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 34,
+              "expected" : "Anxious"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 32,
+              "expected" : "Calm"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 18,
+              "expected" : "Excited"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 11,
+              "expected" : "Love"
+            },
+            {
+              "actual" : "Sad",
+              "count" : 472,
+              "expected" : "Sad"
+            }
+          ],
+          "statsByLabel" : {
+            "Angry" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.6996699669966997,
+                  "recall" : 0.7066666666666667
+                }
+              }
+            },
+            "Anxious" : {
+              "count" : 298,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.7432835820895523,
+                  "recall" : 0.8355704697986577
+                }
+              }
+            },
+            "Calm" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.6259097525473072,
+                  "recall" : 0.7166666666666667
+                }
+              }
+            },
+            "Excited" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.8037735849056604,
+                  "recall" : 0.71
+                }
+              }
+            },
+            "Love" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.8591065292096219,
+                  "recall" : 0.8333333333333334
+                }
+              }
+            },
+            "Sad" : {
+              "count" : 600,
+              "precisionRecall" : {
+                "success" : {
+                  "precision" : 0.8458781362007168,
+                  "recall" : 0.7866666666666666
+                }
+              }
+            }
+          }
+        }
+      },
+      "id" : "7640d9d9-cf4b-42e0-876c-be15a0b17c7d"
+    }
+  },
+  "evaluationEntity" : {
+    "analysedDataType" : "none",
+    "dataResult" : {
+
+    },
+    "id" : "acb769da-7d93-4dd0-af5b-8a1b632a7bbc"
+  },
+  "evaluationState" : "evaluated",
+  "id" : "ED09D616-429F-4514-BB5B-0F5CD6CA0002",
+  "modelEntity" : {
+    "createdDate" : "2026-11-22T17:30:30Z",
+    "experimentID" : "ED09D616-429F-4514-BB5B-0F5CD6CA0002",
+    "id" : "96C31C3F-2FEF-4226-B178-DC9220E7635B",
+    "modelURL" : "Models/MyTextClassifier-mood%201.mlmodel",
+    "modifiedDate" : "2026-11-22T17:30:30Z",
+    "title" : "",
+    "version" : "1.0"
+  },
+  "modifiedDate" : "2026-11-22T20:28:01Z",
+  "preferredFilename" : "MyTextClassifier-mood 1",
+  "settingEntity" : {
+    "algorithmType" : "transferLearning",
+    "augmentations" : [
+
+    ],
+    "featureNames" : [
+
+    ],
+    "handActionClassifierAugmentations" : [
+
+    ],
+    "handPoseClassifierAugmentations" : [
+
+    ],
+    "harVideoAugmentations" : 0,
+    "iterationCount" : 10,
+    "seedType" : "default",
+    "taskType" : "textClassifier",
+    "textClassifierArabicLanguage" : "automatic",
+    "textClassifierCJKLanguage" : "automatic",
+    "textClassifierCyrillicLanguage" : "automatic",
+    "textClassifierIndicLanguage" : "automatic",
+    "textClassifierLatin" : "english",
+    "textClassifierScript" : "latin",
+    "textClassifierThaiLanguage" : "automatic",
+    "transferLearningEmbeddingType" : "bert"
+  },
+  "snapshotRole" : {
+    "withoutSnapshots" : 0
+  },
+  "state" : "trained",
+  "title" : "MyTextClassifier-mood 1",
+  "trainingEntity" : {
+    "analysedDataType" : "datasource",
+    "checkpointMetrics" : {
+
+    },
+    "dataResult" : {
+      "classesCount" : 6,
+      "createdDate" : "2026-11-22T20:00:51Z",
+      "dataAnalysis" : {
+        "classifierAnalysis" : {
+          "labelStats" : {
+            "Angry" : 4800,
+            "Anxious" : 3444,
+            "Calm" : 4800,
+            "Excited" : 4800,
+            "Love" : 4800,
+            "Sad" : 4800
+          }
+        },
+        "issues" : [
+          {
+            "description" : "6 classes found, including Excited, Sad, Angry",
+            "severity" : "debug"
+          },
+          {
+            "description" : "27444 texts found, automatically creating validation set",
+            "severity" : "good"
+          },
+          {
+            "description" : "Smallest class is \"Anxious\" with 3444 texts",
+            "severity" : "debug"
+          },
+          {
+            "description" : "Largest class is \"Excited\" with 4800 text",
+            "severity" : "debug"
+          }
+        ],
+        "objectDetectorAnalysis" : {
+          "details" : {
+
+          }
+        },
+        "summary" : {
+          "canUseValidation" : 1,
+          "classCount" : 6,
+          "sampleCount" : 27444
+        }
+      },
+      "dataSourceID" : "20F93EDC-B95C-464B-9FF4-15A94F794749",
+      "dataURL" : "file:///Users/viitt/Documents/elec3644MobileAppDev/Group%20project/Kizuna-main%202/ML/train.csv",
+      "itemsCount" : 27444
+    },
+    "dataSourceID" : "20F93EDC-B95C-464B-9FF4-15A94F794749",
+    "featureExtractionCheckpointMayBeAvailable" : false,
+    "finishTime" : "2026-11-22T20:27:11Z",
+    "progress" : [
+      {
+        "count" : 1,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 10,
+          "trainingAccuracy" : 0.5144325256347656,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 2,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 9,
+          "trainingAccuracy" : 0.6482979583740235,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 3,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 8,
+          "trainingAccuracy" : 0.7290254211425782,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 4,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 7,
+          "trainingAccuracy" : 0.7696260833740234,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 5,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 6,
+          "trainingAccuracy" : 0.8040673828125,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 6,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 5,
+          "trainingAccuracy" : 0.8262264251708984,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 7,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 4,
+          "trainingAccuracy" : 0.8428092193603516,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 8,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 3,
+          "trainingAccuracy" : 0.8428092193603516,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 9,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 2,
+          "trainingAccuracy" : 0.8777243041992188,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 10,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : true,
+        "tableIndex" : 1,
+        "tcTrainingColumnHeader" : {
+          "elapsedTime" : 0,
+          "hasTraining" : true,
+          "hasValidation" : false,
+          "remainingIterationCount" : 1,
+          "trainingAccuracy" : 0.8777243041992188,
+          "validationAccuracy" : 0
+        }
+      },
+      {
+        "count" : 44,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 1944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 2944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 3944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 4944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 5944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 6944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 7944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 8944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 9944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 10944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 11944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 12944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 13944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 14944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 15944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 16944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 17944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 18944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 19944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 20944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 21944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 22944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 23944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 24944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 25944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26544,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26644,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26744,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26844,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 26944,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 27044,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 27144,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 27244,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 27344,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : false,
+        "tableIndex" : 0
+      },
+      {
+        "count" : 27444,
+        "currentRowIndex" : 0,
+        "isLast" : false,
+        "percentComplete" : 0,
+        "tableDone" : true,
+        "tableIndex" : 0
+      }
+    ],
+    "snapshottableCheckpoints" : {
+
+    },
+    "startTime" : "2026-11-22T20:04:16Z",
+    "trainingAccuracy" : 0.8777510566972745,
+    "trainingResults" : {
+      "textClassifier" : {
+        "accuracy" : 0.8777510566972745,
+        "confusionMatrix" : [
+          {
+            "actual" : "Angry",
+            "count" : 4021,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 146,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 403,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 45,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 37,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 148,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 58,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 3259,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 50,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 13,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 10,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 54,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 444,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 45,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 3985,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 133,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 138,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 55,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 71,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 46,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 245,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 4088,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 266,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 84,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Love",
+            "count" : 47,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Love",
+            "count" : 25,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Love",
+            "count" : 156,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Love",
+            "count" : 111,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Love",
+            "count" : 4426,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Love",
+            "count" : 35,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 157,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 147,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 131,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 42,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 13,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 4310,
+            "expected" : "Sad"
+          }
+        ],
+        "statsByLabel" : {
+          "Angry" : {
+            "count" : 4800,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.8380575239683201,
+                "recall" : 0.8377083333333334
+              }
+            }
+          },
+          "Anxious" : {
+            "count" : 3444,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.888495092693566,
+                "recall" : 0.9462833914053427
+              }
+            }
+          },
+          "Calm" : {
+            "count" : 4800,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.8018108651911469,
+                "recall" : 0.8302083333333333
+              }
+            }
+          },
+          "Excited" : {
+            "count" : 4800,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.9223826714801444,
+                "recall" : 0.8516666666666667
+              }
+            }
+          },
+          "Love" : {
+            "count" : 4800,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.9051124744376278,
+                "recall" : 0.9220833333333334
+              }
+            }
+          },
+          "Sad" : {
+            "count" : 4800,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.9197609901835254,
+                "recall" : 0.8979166666666667
+              }
+            }
+          }
+        }
+      }
+    },
+    "validationAccuracy" : 0.7583383869011522,
+    "validationResults" : {
+      "textClassifier" : {
+        "accuracy" : 0.7583383869011522,
+        "confusionMatrix" : [
+          {
+            "actual" : "Angry",
+            "count" : 424,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 20,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 115,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 15,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 4,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Angry",
+            "count" : 22,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 18,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 249,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 15,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 3,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 2,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Anxious",
+            "count" : 11,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 91,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 11,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 430,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 37,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 18,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Calm",
+            "count" : 13,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 28,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 14,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 62,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 426,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 47,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Excited",
+            "count" : 23,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Love",
+            "count" : 12,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Love",
+            "count" : 7,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Love",
+            "count" : 33,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Love",
+            "count" : 31,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Love",
+            "count" : 500,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Love",
+            "count" : 17,
+            "expected" : "Sad"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 33,
+            "expected" : "Angry"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 34,
+            "expected" : "Anxious"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 32,
+            "expected" : "Calm"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 18,
+            "expected" : "Excited"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 11,
+            "expected" : "Love"
+          },
+          {
+            "actual" : "Sad",
+            "count" : 472,
+            "expected" : "Sad"
+          }
+        ],
+        "statsByLabel" : {
+          "Angry" : {
+            "count" : 600,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.6996699669966997,
+                "recall" : 0.7066666666666667
+              }
+            }
+          },
+          "Anxious" : {
+            "count" : 298,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.7432835820895523,
+                "recall" : 0.8355704697986577
+              }
+            }
+          },
+          "Calm" : {
+            "count" : 600,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.6259097525473072,
+                "recall" : 0.7166666666666667
+              }
+            }
+          },
+          "Excited" : {
+            "count" : 600,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.8037735849056604,
+                "recall" : 0.71
+              }
+            }
+          },
+          "Love" : {
+            "count" : 600,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.8591065292096219,
+                "recall" : 0.8333333333333334
+              }
+            }
+          },
+          "Sad" : {
+            "count" : 600,
+            "precisionRecall" : {
+              "success" : {
+                "precision" : 0.8458781362007168,
+                "recall" : 0.7866666666666666
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "validationEntity" : {
+    "analysedDataType" : "datasource",
+    "dataResult" : {
+      "classesCount" : 6,
+      "createdDate" : "2026-11-22T20:00:51Z",
+      "dataAnalysis" : {
+        "classifierAnalysis" : {
+          "labelStats" : {
+            "Angry" : 600,
+            "Anxious" : 298,
+            "Calm" : 600,
+            "Excited" : 600,
+            "Love" : 600,
+            "Sad" : 600
+          }
+        },
+        "issues" : [
+          {
+            "description" : "6 classes found, including Excited, Angry, Calm",
+            "severity" : "debug"
+          },
+          {
+            "description" : "3298 texts found, automatically creating validation set",
+            "severity" : "good"
+          },
+          {
+            "description" : "Smallest class is \"Anxious\" with 298 texts",
+            "severity" : "debug"
+          },
+          {
+            "description" : "Largest class is \"Excited\" with 600 text",
+            "severity" : "debug"
+          }
+        ],
+        "objectDetectorAnalysis" : {
+          "details" : {
+
+          }
+        },
+        "summary" : {
+          "canUseValidation" : 1,
+          "classCount" : 6,
+          "sampleCount" : 3298
+        }
+      },
+      "dataSourceID" : "483543C3-EE23-4B81-B5FC-1F4A4B80A742",
+      "dataURL" : "file:///Users/viitt/Documents/elec3644MobileAppDev/Group%20project/Kizuna-main%202/ML/val.csv",
+      "itemsCount" : 3298
+    },
+    "dataSourceID" : "483543C3-EE23-4B81-B5FC-1F4A4B80A742",
+    "splitOptions" : {
+      "strategy" : {
+        "automatic" : {
+
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}
