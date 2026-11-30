@@ -41,14 +41,14 @@ Select the Kizuna scheme.
 Choose an iPhone 17 Pro simulator or your signed device.
 Build and run.
 
-<img width="290" height="578" alt="Screenshot 2026-11-30 at 02 50 44" src="https://github.com/user-attachments/assets/dc021eab-64d6-4cb2-83df-320e9325c529" />
-<img width="290" height="578" alt="Screenshot 2026-11-30 at 03 15 28" src="https://github.com/user-attachments/assets/0115d7ee-3b19-4eb8-b2c8-dd60edfb7876" />
-<img width="290" height="778" alt="Screenshot 2026-11-30 at 02 52 43" src="https://github.com/user-attachments/assets/3ba96067-e51d-4862-8795-18859d3266f5" />
-<img width="290" height="778" alt="Screenshot 2026-11-30 at 02 56 44" src="https://github.com/user-attachments/assets/096a369c-73ae-4a9d-90b4-38108bbc0222" />
-<img width="290" height="778" alt="Screenshot 2026-11-30 at 02 57 46" src="https://github.com/user-attachments/assets/07422606-7820-4735-845a-7a7903a0e7cc" />
-<img width="290" height="778" alt="Screenshot 2026-11-30 at 02 58 53" src="https://github.com/user-attachments/assets/e1a87d24-cf2b-491f-88a9-cae269500af1" />
-<img width="290" height="778" alt="Screenshot 2026-11-30 at 02 59 52" src="https://github.com/user-attachments/assets/98b42cf2-d667-4cce-831e-9b85df431881" />
-<img width="290" height="778" alt="Screenshot 2026-11-30 at 03 02 28" src="https://github.com/user-attachments/assets/4427d523-f505-4582-a019-f0f90b40befe" />
+<img width="290" height="678" alt="Screenshot 2026-11-30 at 02 50 44" src="https://github.com/user-attachments/assets/dc021eab-64d6-4cb2-83df-320e9325c529" />
+<img width="290" height="678" alt="Screenshot 2026-11-30 at 03 15 28" src="https://github.com/user-attachments/assets/0115d7ee-3b19-4eb8-b2c8-dd60edfb7876" />
+<img width="290" height="678" alt="Screenshot 2026-11-30 at 02 52 43" src="https://github.com/user-attachments/assets/3ba96067-e51d-4862-8795-18859d3266f5" />
+<img width="290" height="678" alt="Screenshot 2026-11-30 at 02 56 44" src="https://github.com/user-attachments/assets/096a369c-73ae-4a9d-90b4-38108bbc0222" />
+<img width="290" height="678" alt="Screenshot 2026-11-30 at 02 57 46" src="https://github.com/user-attachments/assets/07422606-7820-4735-845a-7a7903a0e7cc" />
+<img width="290" height="678" alt="Screenshot 2026-11-30 at 02 58 53" src="https://github.com/user-attachments/assets/e1a87d24-cf2b-491f-88a9-cae269500af1" />
+<img width="290" height="678" alt="Screenshot 2026-11-30 at 02 59 52" src="https://github.com/user-attachments/assets/98b42cf2-d667-4cce-831e-9b85df431881" />
+<img width="290" height="678" alt="Screenshot 2026-11-30 at 03 02 28" src="https://github.com/user-attachments/assets/4427d523-f505-4582-a019-f0f90b40befe" />
 
 
 To build from Terminal:
